@@ -178,3 +178,34 @@ footer > a[aria-label]:is(:hover, :focus-visible) svg {
 @media (prefers-reduced-motion: reduce) {
   footer > a[aria-label], footer > a[aria-label] svg { transition: none; }
 }
+
+/* About page */
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 72ch) minmax(14rem, 22rem);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: start;
+}
+.about-detail h2:first-child, .about-summary h2 { margin-top: 0; }
+.about-detail p { margin: 0 0 1.25rem; }
+.about-summary {
+  border-left: 1px solid var(--line);
+  padding-left: 1.5rem;
+  font-size: .875rem;
+}
+.about-summary dl { margin: 0; }
+.about-summary dt {
+  color: var(--muted);
+  font-size: .8125rem;
+  margin-top: 1rem;
+}
+.about-summary dd { margin: .15rem 0 0; }
+@media (max-width: 48rem) {
+  .about-layout { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .about-summary {
+    grid-row: 1;
+    border-left: 0;
+    border-block: 1px solid var(--line);
+    padding: 1rem 0;
+  }
+}
