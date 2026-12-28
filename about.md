@@ -1,16 +1,20 @@
 ---
 layout: page
-title: About Me
+title: Personal
 permalink: /about/
 ---
 
-<nav class="about-nav" aria-label="About sections">
-  <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>Quick bio</a>
-  <a href="{{ '/about/details/' | relative_url }}"{% if page.url == '/about/details/' %} aria-current="page"{% endif %}>Detailed About</a>
+<nav class="about-nav" aria-label="Profile sections">
+  <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>Personal</a>
+  <a href="{{ '/about/details/' | relative_url }}"{% if page.url == '/about/details/' %} aria-current="page"{% endif %}>Technical</a>
 </nav>
 
-## Quick bio
+## Everyday life
 
-A short bio will be added here.
+A personal introduction and everyday interests will be added here.
 
-[Read the detailed About page]({{ '/about/details/' | relative_url }})
+## Why I blog
+
+A note about this blog will be added here.
+
+[Explore Technical]({{ '/about/details/' | relative_url }})
