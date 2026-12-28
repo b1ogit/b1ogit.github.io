@@ -144,25 +144,38 @@ footer a:last-child { margin-left: auto; text-decoration: underline; }
 }
 
 /* Footer contact icons */
-footer > [aria-label] {
+footer {
+  column-gap: .5rem;
+  row-gap: .5rem;
+}
+footer > a[aria-label] {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  flex: 0 0 36px;
-  width: 36px;
-  height: 36px;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   line-height: 1;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: background-color 160ms ease, box-shadow 160ms ease;
 }
-footer > [aria-label] svg {
+footer > a[aria-label] svg {
   display: block;
   flex: none;
   width: 22px;
   height: 22px;
+  transition: filter 160ms ease;
+}
+footer > a[aria-label]:is(:hover, :focus-visible) {
+  text-decoration: none;
+  background-color: color-mix(in srgb, var(--ink) 9%, transparent);
+  box-shadow: 0 0 14px color-mix(in srgb, var(--ink) 38%, transparent);
 }
 footer > a[aria-label]:is(:hover, :focus-visible) svg {
-  filter: drop-shadow(0 0 3px color-mix(in srgb, currentColor 30%, transparent));
+  filter: drop-shadow(0 0 4px color-mix(in srgb, var(--ink) 70%, transparent));
 }
-footer > [aria-label="Email"] svg { width: 24px; height: 24px; }
-footer > [aria-label="GitHub"] svg { width: 20px; height: 20px; }
-footer > [aria-label="X"] svg { width: 19px; height: 19px; }
+@media (prefers-reduced-motion: reduce) {
+  footer > a[aria-label], footer > a[aria-label] svg { transition: none; }
+}
