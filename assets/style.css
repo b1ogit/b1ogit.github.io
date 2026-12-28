@@ -152,29 +152,28 @@ footer > a[aria-label] {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  flex: 0 0 44px;
-  width: 44px;
-  height: 44px;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
   padding: 0;
-  line-height: 1;
-  border-radius: 50%;
+  color: var(--muted);
   text-decoration: none;
-  transition: background-color 160ms ease, box-shadow 160ms ease;
+  border-radius: 4px;
+  transition: color 160ms ease;
 }
 footer > a[aria-label] svg {
   display: block;
-  flex: none;
   width: 22px;
   height: 22px;
+  flex: none;
   transition: filter 160ms ease;
 }
 footer > a[aria-label]:is(:hover, :focus-visible) {
+  color: var(--ink);
   text-decoration: none;
-  background-color: color-mix(in srgb, var(--ink) 9%, transparent);
-  box-shadow: 0 0 14px color-mix(in srgb, var(--ink) 38%, transparent);
 }
 footer > a[aria-label]:is(:hover, :focus-visible) svg {
-  filter: drop-shadow(0 0 4px color-mix(in srgb, var(--ink) 70%, transparent));
+  filter: drop-shadow(0 0 2px color-mix(in srgb, var(--ink) 35%, transparent));
 }
 @media (prefers-reduced-motion: reduce) {
   footer > a[aria-label], footer > a[aria-label] svg { transition: none; }
