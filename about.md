@@ -4,21 +4,13 @@ title: About Me
 permalink: /about/
 ---
 
-<div class="about-layout">
-  <div class="about-detail" markdown="1">
+<nav class="about-nav" aria-label="About sections">
+  <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>Quick bio</a>
+  <a href="{{ '/about/details/' | relative_url }}"{% if page.url == '/about/details/' %} aria-current="page"{% endif %}>Detailed About</a>
+</nav>
 
-## My story
+## Quick bio
 
-A longer introduction will be added here.
+A short bio will be added here.
 
-## Projects and interests
-
-Project notes and interests will be added here.
-
-  </div>
-
-  <aside class="about-summary" aria-labelledby="quick-bio">
-    <h2 id="quick-bio">Quick bio</h2>
-    <p>A short bio will be added here.</p>
-  </aside>
-</div>
+[Read the detailed About page]({{ '/about/details/' | relative_url }})
