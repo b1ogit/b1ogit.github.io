@@ -26,8 +26,8 @@
   <header>
     <a class="brand" href="{{ '/' | relative_url }}">blogit</a>
     <nav aria-label="Main">
-      {% assign names = 'Home,About Me,All Posts,Categories' | split: ',' %}
-      {% assign paths = '/,/about/,/archive/,/categories/' | split: ',' %}
+      {% assign names = 'Home,About Me,Detailed About,All Posts,Categories' | split: ',' %}
+      {% assign paths = '/,/about/,/about/details/,/archive/,/categories/' | split: ',' %}
       {% for name in names %}
         {% assign path = paths[forloop.index0] %}
         <a href="{{ path | relative_url }}"{% if path == page.url or forloop.first and page.home %} aria-current="page"{% endif %}>{{ name }}</a>
