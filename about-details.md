@@ -1,22 +1,22 @@
 ---
 layout: page
-title: Detailed About
+title: Technical
 permalink: /about/details/
 ---
 
-<nav class="about-nav" aria-label="About sections">
-  <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>Quick bio</a>
-  <a href="{{ '/about/details/' | relative_url }}"{% if page.url == '/about/details/' %} aria-current="page"{% endif %}>Detailed About</a>
+<nav class="about-nav" aria-label="Profile sections">
+  <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>Personal</a>
+  <a href="{{ '/about/details/' | relative_url }}"{% if page.url == '/about/details/' %} aria-current="page"{% endif %}>Technical</a>
 </nav>
 
-## My story
+## Education and experience
 
-A longer introduction will be added here.
+Academic and professional background will be added here.
 
-## Projects and interests
+## Projects and research
 
-Project notes and interests will be added here.
+Project and research notes will be added here.
 
-## Why this blog
+## Skills and interests
 
-A note about the blog will be added here.
+Technical interests will be added here.
